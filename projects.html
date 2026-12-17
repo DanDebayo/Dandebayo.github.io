@@ -1,136 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <title>Daniel Adebayo</title>
-    <meta name="description" content="">
-    <meta name="author" content="">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Daniel Adebayo</title>
+  <meta name="description" content="Games and graphics projects by Daniel Adebayo: SPU GradPro in Unity, and Snake and a particle system in C++ with SFML.">
+  <meta name="author" content="Daniel Adebayo">
+  <meta name="theme-color" content="#1a1c21">
+  <link rel="canonical" href="https://dandebayo.github.io/projects.html">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    
-    <!-- Link to the external CSS file -->
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/skeleton/2.0.4/skeleton.min.css">
-    <link rel="stylesheet" href="custom.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Daniel Adebayo">
+  <meta property="og:description" content="Games and graphics projects in Unity, C++ and SFML, with code excerpts.">
+  <meta property="og:url" content="https://dandebayo.github.io/projects.html">
+  <meta property="og:image" content="https://dandebayo.github.io/images/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 
-    <link rel="icon" type="image/png" href="images/undraw/logo.png">
-    <style>
-      .project-row img {
-          width: 100%; /* Make it responsive, adjusting to container size */
-          max-width: 400px; /* Set a max width for the image */
-          height: auto; /* Maintain aspect ratio */
-      }
-    </style>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <div class="header container">
-      <div class="row">
-        <div class="twelve columns">
-          <nav>
-            <ul>
-                <li class="myname"><a href="index.html">Daniel Adebayo</a></li>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="resume.html">Resume</a></li>
-            </ul>
-        </nav>
-        </div>
-      </div>
-      <hr>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html">Daniel Adebayo</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
+  </header>
 
- 
-<div class="container">
-  <div class="row">
-    <div class="twelve columns">
-
+  <main id="main">
+    <div class="wrap page-intro">
       <h1>Projects</h1>
-
-      This is a curated list of projects that I have worked on throughout
-      the years.
-
+      <p>Things I've built, with excerpts from the code and links to the full source.</p>
     </div>
-  </div>
 
-  <hr>
+    <div class="wrap">
+      <article class="project" id="spu-gradpro" aria-labelledby="spu-gradpro-title">
+        <div class="project-main">
+          <a class="frame" href="https://www.youtube.com/watch?v=yrzPnA0HnA0" tabindex="-1" aria-hidden="true">
+            <img src="images/spu-gradpro.webp" width="858" height="591" loading="lazy" alt="">
+          </a>
+          <div>
+            <h2 id="spu-gradpro-title">SPU GradPro</h2>
+            <dl class="facts">
+              <dt>Engine</dt><dd>Unity</dd>
+              <dt>Language</dt><dd>C#</dd>
+              <dt>Team</dt><dd>The 3D Trailblazers, senior project</dd>
+            </dl>
+            <p>
+              Fewer students were choosing computer science at Seattle Pacific University, so
+              for our senior project we made a 3D game about life as a CS student there. It
+              teaches material from the Data Structures 1 and 2 courses through questions in
+              the style of LeetCode problems.
+            </p>
+            <h3>What I did</h3>
+            <p>
+              I built tools that made the designers' work easier, and I optimized the game so
+              it runs well on more devices.
+            </p>
+            <div class="actions">
+              <a class="button primary" href="https://www.youtube.com/watch?v=yrzPnA0HnA0">Watch the demo</a>
+              <a class="button" href="https://github.com/kimanjea/SPU-GradPro">See the code</a>
+            </div>
+          </div>
+        </div>
+      </article>
 
-  <!-- Project One Start -->
-  <div class="row project-row">
-    <div class="two-thirds column">
-      <h2 id="2D Particle system"><a href="https://github.com/DanDebayo/Particles-SFML-">2D Particles-SFML</a></h2>
-      
-      <p>
-        Particle System with SFML
-        A simple particle system built using C++ and the SFML library. This project simulates particles with random positions, velocities, and lifespans, 
-        creating a dynamic visual effect. Each particle moves according to its velocity and fades out after a set lifespan, offering a customizable and visually engaging simulation.
-      </p>
-   
+      <article class="project" id="snake" aria-labelledby="snake-title">
+        <div class="project-main">
+          <a class="frame" href="https://github.com/DanDebayo/Snake-game" tabindex="-1" aria-hidden="true">
+            <img src="images/snake.webp" width="1200" height="942" loading="lazy" alt="">
+          </a>
+          <div>
+            <h2 id="snake-title">Snake</h2>
+            <dl class="facts">
+              <dt>Language</dt><dd>C++</dd>
+              <dt>Library</dt><dd>SFML</dd>
+              <dt>Engine</dt><dd>None</dd>
+            </dl>
+            <p>
+              Classic Snake: eat the food, grow longer, and don't hit a wall or your own tail.
+              I wrote it without an engine to learn how a game loop, input and drawing fit
+              together.
+            </p>
+            <p>
+              There's a start menu you click through, a running score, P to pause and Escape
+              to quit.
+            </p>
+            <div class="actions">
+              <a class="button" href="https://github.com/DanDebayo/Snake-game">See the code</a>
+            </div>
+          </div>
+        </div>
+        <figure class="code">
+          <div class="code-tab"><strong>snake.cpp</strong><span>Lines 36 to 56</span></div>
+          <pre><code style="--start: 35"><span class="ln"><span class="ty">std::array</span>&lt;<span class="ty">std::string</span>, MAP_HEIGHT&gt; map_sketch = {</span><span class="ln">        <span class="st">"##########################"</span>,</span><span class="ln">        <span class="st">"#                        #"</span>,</span><span class="ln">        <span class="st">"# #         #######      #"</span>,</span><span class="ln">        <span class="st">"# #         #      #     #"</span>,</span><span class="ln">        <span class="st">"# #####     #   ######   #"</span>,</span><span class="ln">        <span class="st">"#     #     #        #   #"</span>,</span><span class="ln">        <span class="st">"#     #     # #####      #"</span>,</span><span class="ln">        <span class="st">"#     #     #     #      #"</span>,</span><span class="ln">        <span class="st">"#   #         #   #      #"</span>,</span><span class="ln">        <span class="st">"#      ####   #          #"</span>,</span><span class="ln">        <span class="st">"#  #      #   #   #      #"</span>,</span><span class="ln">        <span class="st">"#    ###  #   ### #      #"</span>,</span><span class="ln">        <span class="st">"#   #            ## # #  #"</span>,</span><span class="ln">        <span class="st">"#      # # # #           #"</span>,</span><span class="ln">        <span class="st">"#   #    #      # ###    #"</span>,</span><span class="ln">        <span class="st">"#     #  # # ####        #"</span>,</span><span class="ln">        <span class="st">"# #####   #   # # #####  #"</span>,</span><span class="ln">        <span class="st">"#                        #"</span>,</span><span class="ln">        <span class="st">"##########################"</span></span><span class="ln">    };</span></code></pre>
+          <figcaption>
+            Each level starts as a text sketch. When the game loads, every # becomes a wall
+            cell in the grid, so drawing a new map takes a minute.
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="project" id="particles" aria-labelledby="particles-title">
+        <div class="project-main">
+          <a class="frame" href="https://github.com/DanDebayo/Particles-SFML-" tabindex="-1" aria-hidden="true">
+            <img src="images/particles.webp" width="1200" height="1003" loading="lazy" alt="">
+          </a>
+          <div>
+            <h2 id="particles-title">Particle system</h2>
+            <dl class="facts">
+              <dt>Language</dt><dd>C++</dd>
+              <dt>Library</dt><dd>SFML</dd>
+            </dl>
+            <p>
+              Every frame the system spawns a particle at a random position with a random
+              velocity and a lifespan of one to three seconds. Each particle moves by its
+              velocity times the frame time, and is removed when its time runs out.
+            </p>
+            <div class="actions">
+              <a class="button" href="https://github.com/DanDebayo/Particles-SFML-">See the code</a>
+            </div>
+          </div>
+        </div>
+        <figure class="code">
+          <div class="code-tab"><strong>circles.cpp</strong><span>Lines 36 to 47</span></div>
+          <pre><code style="--start: 35"><span class="ln"><span class="kw">void</span> update(<span class="ty">sf::Time</span> dt)</span><span class="ln">{</span><span class="ln">    <span class="kw">for</span> (<span class="kw">auto</span>&amp; particle : particles)</span><span class="ln">    {</span><span class="ln">        particle.update(dt);</span><span class="ln">    }</span><span class="ln"> </span><span class="ln">    particles.erase(</span><span class="ln">        <span class="ty">std::remove_if</span>(particles.begin(), particles.end(),</span><span class="ln">            [](<span class="kw">const</span> <span class="ty">Particle</span>&amp; p) { <span class="kw">return</span> p.lifespan &lt;= <span class="ty">sf::Time</span>::Zero; }),</span><span class="ln">        particles.end());</span><span class="ln">}</span></code></pre>
+          <figcaption>
+            The update step: move every particle, then drop the expired ones in a single pass
+            with erase and remove_if.
+          </figcaption>
+        </figure>
+      </article>
     </div>
-    <div class="one-third column">
-      <a href="https://github.com/DanDebayo/Particles-SFML-"><img src="images/project/Particles_SFML.png" alt="img"></a>
+  </main>
+
+  <footer class="site-foot" id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <p>Email is the quickest way to reach me.</p>
+      <a class="email" href="mailto:olasubomidadebayo@gmail.com">olasubomidadebayo@gmail.com</a>
+      <ul class="social">
+        <li><a href="https://github.com/DanDebayo">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/olasubomi-adebayo/">LinkedIn</a></li>
+        <li><a href="https://www.twitch.tv/backedtrucker307">Twitch</a></li>
+      </ul>
+      <p class="fine-print">Daniel Adebayo, Seattle area</p>
     </div>
-  </div>
-  <!-- Project One End -->
-
-  <hr>
-
-  <!-- Project Two Start -->
-  <div class="row project-row">
-    <div class="two-thirds column">
-      <h2 id="Snake-sfml"><a href="https://github.com/DanDebayo/Snake-game">Snake-game</a></h2>
-      
-      <p>
-        This is a classic Snake game developed using SFML (Simple and Fast Multimedia Library). The game features a user-friendly interface with a dynamic menu, allowing players to start or exit the game easily. 
-        Players control the snake to collect food while avoiding collisions with the walls and their own tail. 
-        The game implements various features, including score tracking, pause functionality, and a visually appealing graphical environment.
-      </p>
-   
-    </div>
-    <div class="one-third column">
-      <a href="https://github.com/DanDebayo/Snake-game"><img src="images/project/Snake_SFML.png" alt="img"></a>
-    </div>
-  </div>
-  <!-- Project Two End -->
-
-  <hr>
-
-  <!-- Project Three Start -->
-  <div class="row project-row">
-    <div class="two-thirds column">
-      <h2 id="SPU-gradpro"><a href="https://github.com/kimanjea/SPU-GradPro">SPU-Gradpro</a></h2>
-      
-      <p>
-        In recent years, Seattle Pacific University's (SPU) enrollment numbers have been decreasing, particularly among students pursuing a Computer Science major. To address this challenge, we, the 3D Trailblazers, developed SPU GradPro, a 3D aided design game aimed at retaining current SPU students in the engineering and computer science department. Our goal is to inspire students to navigate the rigorous curriculum and attract incoming freshmen and transfer students to SPU.
-
-The app focuses on concepts from SPU's Data Structures 1 and 2 courses and incorporates LeetCode-inspired questions. Through various engaging game mechanics, SPU GradPro enhances knowledge retention while providing a fun and immersive college experience.
-
-<p> Watch the demo <a href="https://www.youtube.com/watch?v=yrzPnA0HnA0">here</a>.</p>
-      </p>
-   
-    </div>
-    <div class="one-third column">
-      <a href="https://github.com/kimanjea/SPU-GradPro"><img src="images/project/SPU-gradpro.png" alt="img"></a>
-    </div>
-  </div>
-  <!-- Project Three End -->
-
-  <hr>
-
-</div>
-
-<div class="container">
-  <div class="footer">
-    <hr>
-    <ul>
-       <li><a href="mailto:olasubomidadebayo@gmail.com" title="">  <img src="/img/email.png" alt="email"> </a></li>
-          <li><a href="https://github.com/DanDebayo"><img src="images/undraw/github.png" alt="github"></a></li>
-          <li><a href="https://www.linkedin.com/in/olasubomi-adebayo/"><img src="images/undraw/linked-in.png" alt="linkedin"></a></li>
-          <li><a href="https://www.twitch.tv/backedtrucker307"><img src="images/undraw/twitch.png" alt="twitch"></a></li>
-    </ul>
-  </div>
-</div>
-
+  </footer>
 </body>
 </html>

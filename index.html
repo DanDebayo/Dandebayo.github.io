@@ -1,89 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <title>Daniel Adebayo</title>
-    <meta name="description" content="Portfolio">
-    <meta name="author" content="Daniel Adebayo">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel Adebayo | Games and graphics programming</title>
+  <meta name="description" content="Daniel Adebayo is a programmer in the Seattle area who makes games and graphics programs in C++ and C#.">
+  <meta name="author" content="Daniel Adebayo">
+  <meta name="theme-color" content="#1a1c21">
+  <link rel="canonical" href="https://dandebayo.github.io/">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    
-    <!-- Link to the external CSS file -->
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/skeleton/2.0.4/skeleton.min.css">
-    <link rel="stylesheet" href="custom.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Daniel Adebayo | Games and graphics programming">
+  <meta property="og:description" content="Games and graphics programs in C++ and C#, with a live raymarched scene on the home page.">
+  <meta property="og:url" content="https://dandebayo.github.io/">
+  <meta property="og:image" content="https://dandebayo.github.io/images/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 
-    <link rel="icon" type="image/png" href="images\undraw\logo.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <div class="header container">
-      <div class="row">
-        <div class="twelve columns">
-          <nav>
-            <ul>
-                <li class="myname"><a href="index.html">Daniel Adebayo</a></li>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="resume.html">Resume</a></li>
-            </ul>
-        </nav>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html">Daniel Adebayo</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="intro">
+      <div class="hero-text">
+        <h1 id="intro"><span>Daniel</span> <span>Adebayo</span></h1>
+        <p class="lede">
+          I make games and graphics programs in C++ and C#.
+          <span>Right now I'm learning OpenGL and CUDA.</span>
+        </p>
+        <div class="actions">
+          <a class="button primary" href="projects.html">See my projects</a>
+          <a class="button" href="resume.html">Read my resume</a>
         </div>
       </div>
-      <hr>
-    </div>
 
-    <div class="container">
-      <div class="row">
-        <div class="twelve columns">
-          <h1>Hello There!</h1>
-          <div class="row">
-            <div class="two-thirds column">
-              <p>
-                This is the website owned by Daniel currently based in Seattle. I am an IT analyst and aspiring software developer focusing on real-time computer graphics, mainly using technologies such as OpenGL,
-                Unity and unreal engine with the languages
-                 C++, Cuda and C#. I also have skills in Python and Rust. I am still learning and improving my skills in these areas, but I just enjoy making things and learning in this field.
-
-                In my spare time, I like to work on side projects related to computer graphics and game development. I also enjoy playing video games, watching movies and anime.
-              </p>
-            </div>
-            <div class="one-third column portrait">
-              <img src="images/undraw/logo.png" alt="img">
-            </div>
+      <div class="viewport" data-viewport data-view="lit">
+        <div class="vp-bar">
+          <div class="vp-tabs" role="group" aria-label="View">
+            <button type="button" data-mode="0" data-name="lit" aria-pressed="true">Lit</button>
+            <button type="button" data-mode="1" data-name="normals" aria-pressed="false">Normals</button>
+            <button type="button" data-mode="2" data-name="depth" aria-pressed="false">Depth</button>
+            <button type="button" data-mode="3" data-name="steps" aria-pressed="false">Steps</button>
+          </div>
+          <div class="vp-stats" aria-hidden="true">
+            <span data-stat="frame">Starting</span>
+            <span data-stat="res"></span>
           </div>
         </div>
-      </div>
-
-      <hr>
-
-      <h3 id="gallery">Few stuff that has been made by me</h3>
-      <div class="row gallery-row">
-        <div class="one-third column">
-          <a href="https://Dandebayo.github.io/projects.html#Snake-sfml"><img src="images/project/Snake_SFML.png" alt="Snake Game developed using SFML"></a>
+        <div class="vp-stage">
+          <canvas role="img" aria-label="A live 3D render of soft white blobs merging above a grid floor."></canvas>
+          <svg class="gizmo" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="30" fill="rgba(20, 22, 26, 0.6)"/>
+            <g data-axis="x"><line x1="32" y1="32" x2="54" y2="32"/><circle cx="54" cy="32" r="6"/><text x="54" y="35.2">X</text></g>
+            <g data-axis="y"><line x1="32" y1="32" x2="32" y2="10"/><circle cx="32" cy="10" r="6"/><text x="32" y="13.2">Y</text></g>
+            <g data-axis="z"><line x1="32" y1="32" x2="20" y2="44"/><circle cx="20" cy="44" r="6"/><text x="20" y="47.2">Z</text></g>
+          </svg>
         </div>
       </div>
-      <div class="row gallery-row">
-        <div class="one-third column">
-          <a href="https://Dandebayo.github.io/projects.html#2D%20Particle%20system"><img src="images/project/Particles_SFML.png" alt="2D Particles Simulation in SFML"></a>
-        </div>
-        <div class="one-third column">
-          <a href="https://Dandebayo.github.io/projects.html#SPU-gradpro"><img src="images/project/SPU-gradpro.png" alt="SPU GradPro Project"></a>
-        </div>
-      </div>
-    </div>
+      <p class="vp-caption">
+        Running live on your GPU: a fragment shader raymarches five spheres blended with a
+        smooth minimum. Switch views to see the surface normals, the depth, and how many
+        raymarch steps each pixel took. Drag to orbit.
+      </p>
+    </section>
 
-    <div class="container">
-      <div class="footer">
-        <hr>
-        <ul>
-          <li><a href="mailto:olasubomidadebayo@gmail.com"><img src="images/undraw/email.png" alt="email"></a></li>
-          <li><a href="https://github.com/DanDebayo"><img src="images/undraw/github.png" alt="github"></a></li>
-          <li><a href="https://www.linkedin.com/in/olasubomi-adebayo/"><img src="images/undraw/linked-in.png" alt="linkedin"></a></li>
-          <li><a href="https://www.twitch.tv/backedtrucker307"><img src="images/undraw/twitch.png" alt="twitch"></a></li>
+    <section class="section" aria-labelledby="work">
+      <div class="wrap">
+        <h2 class="section-head" id="work">Projects</h2>
+        <ul class="work">
+          <li>
+            <a class="frame" href="projects.html#spu-gradpro" tabindex="-1" aria-hidden="true">
+              <img src="images/spu-gradpro.webp" width="858" height="591" loading="lazy" alt="">
+            </a>
+            <h3><a href="projects.html#spu-gradpro">SPU GradPro</a></h3>
+            <p>A 3D game my senior project team made to teach data structures.</p>
+            <p class="stack">Unity and C#, team project</p>
+          </li>
+          <li>
+            <a class="frame" href="projects.html#snake" tabindex="-1" aria-hidden="true">
+              <img src="images/snake.webp" width="1200" height="942" loading="lazy" alt="">
+            </a>
+            <h3><a href="projects.html#snake">Snake</a></h3>
+            <p>Classic Snake with a menu, pause and a score, written without a game engine.</p>
+            <p class="stack">C++ and SFML</p>
+          </li>
+          <li>
+            <a class="frame" href="projects.html#particles" tabindex="-1" aria-hidden="true">
+              <img src="images/particles.webp" width="1200" height="1003" loading="lazy" alt="">
+            </a>
+            <h3><a href="projects.html#particles">Particle system</a></h3>
+            <p>Particles that spawn with random velocities and expire after a few seconds.</p>
+            <p class="stack">C++ and SFML</p>
+          </li>
         </ul>
+        <p class="more"><a href="projects.html">See the code and details for each project</a></p>
       </div>
-    </div>
+    </section>
 
+    <section class="section" aria-labelledby="about">
+      <div class="wrap split">
+        <h2 class="section-head" id="about">About me</h2>
+        <div class="prose">
+          <p>
+            I studied computer science at Seattle Pacific University and I work in IT in
+            the Seattle area. I'm working toward a software development role in graphics
+            and games.
+          </p>
+          <p>
+            So far I've built games with SFML and Unity, and I'm learning OpenGL and CUDA.
+            I also write C#, Python and Rust.
+          </p>
+          <p>Outside of work I play video games and watch movies and anime.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot" id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <p>Email is the quickest way to reach me.</p>
+      <a class="email" href="mailto:olasubomidadebayo@gmail.com">olasubomidadebayo@gmail.com</a>
+      <ul class="social">
+        <li><a href="https://github.com/DanDebayo">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/olasubomi-adebayo/">LinkedIn</a></li>
+        <li><a href="https://www.twitch.tv/backedtrucker307">Twitch</a></li>
+      </ul>
+      <p class="fine-print">Daniel Adebayo, Seattle area</p>
+    </div>
+  </footer>
+  <script src="js/viewport.js" defer></script>
 </body>
 </html>
